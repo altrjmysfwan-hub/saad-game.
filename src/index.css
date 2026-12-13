@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    direction: rtl;
+    font-family: 'Cairo', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.wood-bg {
+  background-color: #2A180C;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(200, 150, 62, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(139, 90, 43, 0.22) 0%, transparent 50%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 2px,
+      transparent 2px,
+      transparent 14px
+    );
+}
+
+.arabesque-border {
+  border: 2px solid #D7C2A3;
+  box-shadow: 0 20px 50px rgba(25, 12, 4, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(139, 90, 43, 0.08);
+  border-radius: 999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #B88D56;
+  border-radius: 999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #8B5A2B;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float {
+  animation: floatSlow 3.5s ease-in-out infinite;
+}
